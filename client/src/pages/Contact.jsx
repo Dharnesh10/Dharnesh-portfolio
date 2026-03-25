@@ -31,10 +31,10 @@ const Contact = ({ showPhoto }) => {
   }
 
   const contactInfo = [
-    { icon: Mail, label: 'Email', value: 'john.doe@example.com', href: 'mailto:john.doe@example.com' },
-    { icon: Github, label: 'GitHub', value: '@johndoe', href: 'https://github.com' },
-    { icon: Linkedin, label: 'LinkedIn', value: 'in/johndoe', href: 'https://linkedin.com' },
-    { icon: MapPin, label: 'Location', value: 'San Francisco, CA', href: '#' },
+    { icon: Mail, label: 'Email', value: 'dharneshk10@gmail.com', href: 'mailto:dharneshk10@gmail.com' },
+    { icon: Github, label: 'GitHub', value: '@dharnesh', href: 'https://github.com/Dharnesh10' },
+    { icon: Linkedin, label: 'LinkedIn', value: 'in/dharnesh', href: 'https://www.linkedin.com/in/dharnesh-k-620991291/' },
+    { icon: MapPin, label: 'Location', value: 'India, Tamil Nadu', href: '#' },
   ]
 
   return (
@@ -156,7 +156,7 @@ const Contact = ({ showPhoto }) => {
                       onChange={handleChange}
                       required
                       className="w-full px-4 py-3 rounded-lg bg-white/5 border border-white/10 focus:border-cyan focus:outline-none transition-colors duration-300 text-white"
-                      placeholder="John Doe"
+                      placeholder="Dharnesh"
                     />
                   </div>
 
@@ -169,7 +169,7 @@ const Contact = ({ showPhoto }) => {
                       onChange={handleChange}
                       required
                       className="w-full px-4 py-3 rounded-lg bg-white/5 border border-white/10 focus:border-cyan focus:outline-none transition-colors duration-300 text-white"
-                      placeholder="john@example.com"
+                      placeholder="dharnesh@example.com"
                     />
                   </div>
 
